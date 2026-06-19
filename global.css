@@ -1,3 +1,29 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode */
+    --color-primary: #22c55e; /* Bright Green (Tailwind Green 500) */
+    --color-secondary: #2563eb;
+    --color-background: #ffffff;
+    --color-surface: #f4f4f5;
+    --color-text: #09090b;
+    --color-text-muted: #71717a;
+    --color-border: #e4e4e7;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      /* Dark Mode */
+      --color-primary: #14532d; /* Deep Dark Green (Tailwind Green 900) */
+      --color-secondary: #60a5fa;
+      --color-background: #09090b;
+      --color-surface: #18181b;
+      --color-text: #f4f4f5;
+      --color-text-muted: #a1a1aa;
+      --color-border: #27272a;
+    }
+  }
+}
